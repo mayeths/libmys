@@ -12,10 +12,12 @@ AGENT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 CURSOR_HOME="${CURSOR_HOME:-$HOME/.cursor}"
 CLAUDE_HOME="${CLAUDE_HOME:-$HOME/.claude}"
 CODEX_HOME="${CODEX_HOME:-$HOME/.codex}"
+AGY_HOME="${AGY_HOME:-$HOME/.gemini/config}"
 
 mkdir -p "$CURSOR_HOME"
 mkdir -p "$CLAUDE_HOME"
 mkdir -p "$CODEX_HOME"
+mkdir -p "$AGY_HOME"
 
 DRY_RUN=0; FORCE=0; UNLINK=0
 for arg in "$@"; do
@@ -41,12 +43,16 @@ MAPPINGS=(
   "skills|items|$CURSOR_HOME/skills"
   "skills|items|$CLAUDE_HOME/skills"
   "skills|items|$CODEX_HOME/skills"
+  "skills|items|$AGY_HOME/skills"
 
   # Cursor global rules: link name stays *.mdc. Target is the *.md source.
   "rules|items-mdc|$CURSOR_HOME/rules"
 
   # Claude Code user rules: ~/.claude/rules/*.md must point at a *.md file.
   "rules|items|$CLAUDE_HOME/rules"
+
+  # Antigravity global rules: ~/.gemini/config/rules/*.md
+  "rules|items|$AGY_HOME/rules"
 )
 
 # --- helpers -----------------------------------------------------------------
