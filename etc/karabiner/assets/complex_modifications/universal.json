@@ -550,7 +550,7 @@
                             "description": "WHEN IS External Keyboard",
                             "identifiers": [
                                 {
-                                    "is_built_in_keyboard": true,
+                                    "is_built_in_keyboard": false,
                                     "is_keyboard": true
                                 }
                             ]
@@ -635,7 +635,7 @@
                             "description": "WHEN IS External Keyboard",
                             "identifiers": [
                                 {
-                                    "is_built_in_keyboard": true,
+                                    "is_built_in_keyboard": false,
                                     "is_keyboard": true
                                 }
                             ]
@@ -1297,7 +1297,7 @@
                             "description": "WHEN IS External Keyboard",
                             "identifiers": [
                                 {
-                                    "is_built_in_keyboard": true,
+                                    "is_built_in_keyboard": false,
                                     "is_keyboard": true
                                 }
                             ]
@@ -1451,15 +1451,15 @@
                             "repeat": true,
                             "key_code": "quote",
                             "modifiers": [
-                                "left_command"
+                                "left_control"
                             ]
                         }
                     ],
                     "to_after_key_up": [
                         {
-                            "key_code": "left_control",
+                            "key_code": "left_command",
                             "modifiers": [
-                                "left_command"
+                                "left_control"
                             ]
                         }
                     ]
