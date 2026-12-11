@@ -1,6 +1,7 @@
 ---
 description: 
 alwaysApply: true
+trigger: always_on
 ---
 
 This is user rule "cluster-practice". Last modified: 2026-10-09.
